@@ -62,7 +62,7 @@ export default function Process() {
 
         {/* Desktop Line */}
 
-        <div className="absolute left-0 right-0 top-10 hidden h-1 bg-cyan-100 lg:block" />
+        <div className="absolute left-0 right-0 top-10 hidden h-1 bg-[#0C79B1]/15 lg:block" />
 
         <div className="grid gap-10 lg:grid-cols-5">
 
@@ -77,25 +77,25 @@ export default function Process() {
                 className="relative text-center"
               >
 
-                <div className="mx-auto flex h-20 w-20 items-center justify-center rounded-full bg-cyan-500 text-white shadow-lg">
+                <div className="mx-auto flex h-20 w-20 items-center justify-center rounded-full bg-[#0C79B1] text-white shadow-lg">
 
                   <Icon size={34} />
 
                 </div>
 
-                <div className="mx-auto mt-5 flex h-10 w-10 items-center justify-center rounded-full bg-slate-900 text-white font-bold">
+                <div className="mx-auto mt-5 flex h-10 w-10 items-center justify-center rounded-full bg-[#52DD48] text-white font-bold">
 
                   {step.id}
 
                 </div>
 
-                <h3 className="mt-6 text-xl font-bold text-slate-900">
+                <h3 className="mt-6 text-xl font-bold text-[#0C79B1]">
 
                   {step.title}
 
                 </h3>
 
-                <p className="mt-4 leading-7 text-slate-600">
+                <p className="mt-4 leading-7 text-[#0C79B1]">
 
                   {step.description}
 

@@ -15,7 +15,7 @@ const features = [
 
 export default function About() {
   return (
-    <Section className="bg-white">
+    <Section className="bg-[#F7FCFF]">
 
       <div className="grid items-center gap-16 lg:grid-cols-2">
 
@@ -37,7 +37,7 @@ export default function About() {
 
           {/* Experience Card */}
 
-          <div className="absolute -bottom-8 -right-5 rounded-3xl bg-cyan-500 p-6 text-white shadow-2xl">
+          <div className="absolute -bottom-8 -right-5 rounded-3xl bg-[#52DD48] p-6 text-white shadow-2xl">
 
             <h2 className="text-4xl font-bold">
               25+
@@ -89,10 +89,10 @@ export default function About() {
 
                 <CheckCircle2
                   size={24}
-                  className="text-cyan-500"
+                  className="text-[#0C79B1]"
                 />
 
-                <span className="text-lg font-medium text-slate-700">
+                <span className="text-lg font-medium text-[#14556E]">
                   {item}
                 </span>
 

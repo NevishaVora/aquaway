@@ -31,10 +31,8 @@ export default function Products() {
             badgeColor={item.badgeColor}
             name={item.name}
             subtitle={item.subtitle}
-            image={item.image}
-            imageLabel={item.imageLabel}
+            variants={item.variants}
             description={item.description}
-            colors={item.colors}
             rating={item.rating}
             reviews={item.reviews}
             features={item.features}

@@ -11,7 +11,7 @@ export default function Paragraph({
 }: ParagraphProps) {
   return (
     <p
-      className={`text-slate-600 leading-8 text-lg ${
+      className={`text-[#0C79B1] leading-8 text-lg ${
         center ? "text-center" : ""
       } ${className}`}
     >

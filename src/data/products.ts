@@ -9,19 +9,31 @@ export const products = [
 
     subtitle: "Premium Water Treatment",
 
-    image: "/Images/pr-1.jpg",
-
-    imageLabel: "White",
+    variants: [
+      {
+        colorName: "White",
+        color: "#ffffff",
+        image: "/Images/pr-1.jpg",
+      },
+      {
+        colorName: "Grey",
+        color: "#9CA3AF",
+        image: "/Images/bs-2.jpg",
+      },
+      {
+        colorName: "Green",
+        color: "#22C55E",
+        image: "/Images/bs-3.jpg",
+      },
+      {
+        colorName: "Blue",
+        color: "#3B82F6",
+        image: "/Images/bs-4.jpg",
+      },
+    ],
 
     description:
       "Advanced reverse osmosis system for industrial water purification.",
-
-    colors: [
-      "#ffffff",
-      "#9CA3AF",
-      "#22C55E",
-      "#3B82F6",
-    ],
 
     rating: 4.9,
 
@@ -51,22 +63,46 @@ export const products = [
 
     subtitle: "Hard Water Solution",
 
-    image: "/Images/pr-2.jpg",
-
-    imageLabel: "Silver",
+    variants: [
+      {
+        colorName: "Gold",
+        color: "#F59E0B",
+        image: "/Images/n1.jpg",
+      },
+      {
+        colorName: "White",
+        color: "#FFFFFF",
+        image: "/Images/n2.jpg",
+      },
+      {
+        colorName: "Pink",
+        color: "#EC4899",
+        image: "/Images/n3.jpg",
+      },
+      {
+        colorName: "Orange",
+        color: "#FB923C",
+        image: "/Images/n4.jpg",
+      },
+      {
+        colorName: "Grey",
+        color: "#9CA3AF",
+        image: "/Images/n5.jpg",
+      },
+      {
+        colorName: "Yellow",
+        color: "#EAB308",
+        image: "/Images/n6.jpg",
+      },
+      {
+        colorName: "Black",
+        color: "#4B5563",
+        image: "/Images/n7.jpg",
+      },
+    ],
 
     description:
       "High-performance softening system for hard water treatment.",
-
-    colors: [
-      "#F59E0B",
-      "#FFFFFF",
-      "#EC4899",
-      "#FB923C",
-      "#9CA3AF",
-      "#EAB308",
-      "#4B5563",
-    ],
 
     rating: 4.8,
 
@@ -96,23 +132,51 @@ export const products = [
 
     subtitle: "Ultra Pure Water",
 
-    image: "/Images/pr-3.jpg",
-
-    imageLabel: "Ocean Blue",
+    variants: [
+      {
+        colorName: "Ocean Blue",
+        color: "#06B6D4",
+        image: "/Images/pr-3.jpg",
+      },
+      {
+        colorName: "Yellow",
+        color: "#FBBF24",
+        image: "/Images/p1.jpg",
+      },
+      {
+        colorName: "Pink",
+        color: "#EC4899",
+        image: "/Images/p2.jpg",
+      },
+      {
+        colorName: "Black",
+        color: "#111827",
+        image: "/Images/p3.jpg",
+      },
+      {
+        colorName: "Orange",
+        color: "#FB923C",
+        image: "/Images/p4.jpg",
+      },
+      {
+        colorName: "White",
+        color: "#FFFFFF",
+        image: "/Images/p5.jpg",
+      },
+      {
+        colorName: "Silver",
+        color: "#D1D5DB",
+        image: "/Images/p6.jpg",
+      },
+      {
+        colorName: "Grey",
+        color: "#6B7280",
+        image: "/Images/p8.jpg",
+      },
+    ],
 
     description:
       "Demineralized water system for pharmaceutical and industrial use.",
-
-    colors: [
-      "#06B6D4",
-      "#FBBF24",
-      "#EC4899",
-      "#111827",
-      "#FB923C",
-      "#FFFFFF",
-      "#D1D5DB",
-      "#6B7280",
-    ],
 
     rating: 4.9,
 
@@ -131,7 +195,7 @@ export const products = [
     oldPrice: "29,999",
 
     buttonColor: "cyan",
-  },
+  }
   // {
   //   id: 4,
 

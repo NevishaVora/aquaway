@@ -59,18 +59,18 @@ export default function MobileMenu({
       >
         {/* Header */}
 
-        <div className="flex items-center justify-between border-b border-slate-200 px-6 py-5">
-          <h2 className="text-lg font-bold text-slate-900">
+        <div className="flex items-center justify-between border-b border-[#0C79B1]/15 px-6 py-5">
+          <h2 className="text-lg font-bold text-[#0A5D8C]">
             Aquaway Technology
           </h2>
 
           <button
             onClick={() => setOpen(false)}
-            className="rounded-lg p-2 transition hover:bg-slate-100"
+            className="rounded-lg p-2 transition hover:bg-[#0C79B1]/10"
           >
             <X
               size={22}
-              className="text-slate-900"
+              className="text-[#0A5D8C]"
             />
           </button>
         </div>
@@ -84,7 +84,7 @@ export default function MobileMenu({
               key={item.name}
               href={item.href}
               onClick={() => setOpen(false)}
-              className={`border-b border-slate-100 py-4 text-[17px] font-medium text-slate-700 transition-all duration-300 hover:translate-x-2 hover:text-cyan-600 ${open
+              className={`border-b border-[#0C79B1]/10 py-4 text-[17px] font-medium text-[#0C79B1] transition-all duration-300 hover:translate-x-2 ${open
                 ? "translate-x-0 opacity-100"
                 : "translate-x-6 opacity-0"
                 }`}
@@ -98,21 +98,21 @@ export default function MobileMenu({
 
           {/* Phone */}
 
-          <div className="mt-8 flex items-center gap-3 rounded-xl bg-cyan-50 p-4">
+          <div className="mt-8 flex items-center gap-3 rounded-xl bg-[#0C79B1]/10 p-4">
 
             <div className="flex h-11 w-11 items-center justify-center rounded-full bg-white">
               <Phone
                 size={18}
-                className="text-cyan-600"
+                className="text-[#0C79B1]"
               />
             </div>
 
             <div>
-              <p className="text-xs text-slate-500">
+              <p className="text-xs text-[#14556E]/70">
                 Call Anytime
               </p>
 
-              <p className="font-semibold text-slate-900">
+              <p className="font-semibold text-[#0A5D8C]">
                 1800-123-AQUA
               </p>
             </div>
