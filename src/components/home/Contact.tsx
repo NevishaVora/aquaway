@@ -1,0 +1,94 @@
+import {
+  Phone,
+  Mail,
+  MapPin,
+} from "lucide-react";
+
+import Section from "../common/Section";
+import ContactForm from "../forms/ContactForm";
+
+export default function Contact() {
+  return (
+    <Section
+      id="contact"
+      className="scroll-mt-24 bg-white py-14 sm:py-16 lg:py-20"
+    >
+      <div className="grid items-start gap-10 md:gap-12 lg:grid-cols-2 lg:gap-16">
+        {/* Left */}
+        <div className="order-2 lg:order-1">
+          <span className="inline-flex rounded-full bg-cyan-500 px-4 py-2 text-xs font-semibold text-white sm:px-5 sm:text-sm">
+            Get Started Today
+          </span>
+
+          <h2 className="mt-5 text-3xl font-bold leading-tight text-gray-800 sm:text-4xl lg:mt-6">
+            Ready for Pure Water?
+          </h2>
+
+          <p className="mt-5 text-[15px] leading-7 text-slate-600 sm:mt-6 sm:text-base sm:leading-8">
+            Book a free demo at your home and experience the Aquaway
+            difference. Our experts will help you choose the perfect purifier
+            for your needs.
+          </p>
+
+          <div className="mt-8 space-y-6 sm:mt-10 sm:space-y-7 lg:mt-12 lg:space-y-8">
+            {/* Phone */}
+            <div className="flex items-center gap-4 sm:gap-5">
+              <div className="flex h-14 w-14 items-center justify-center rounded-full bg-cyan-600 text-white sm:h-16 sm:w-16">
+                <Phone className="h-5 w-5 sm:h-6 sm:w-6" />
+              </div>
+
+              <div>
+                <h4 className="text-base font-bold text-slate-700 sm:text-lg">
+                  Call Us
+                </h4>
+
+                <p className="text-sm text-slate-700 sm:text-base">
+                  1800-123-AQUA
+                </p>
+              </div>
+            </div>
+
+            {/* Email */}
+            <div className="flex items-center gap-4 sm:gap-5">
+              <div className="flex h-14 w-14 items-center justify-center rounded-full bg-cyan-600 text-white sm:h-16 sm:w-16">
+                <Mail className="h-5 w-5 sm:h-6 sm:w-6" />
+              </div>
+
+              <div>
+                <h4 className="text-base font-bold text-slate-700 sm:text-lg">
+                  Email
+                </h4>
+
+                <p className="break-all text-sm text-slate-700 sm:text-base">
+                  hello@aquaway.com
+                </p>
+              </div>
+            </div>
+
+            {/* Address */}
+            <div className="flex items-center gap-4 sm:gap-5">
+              <div className="flex h-14 w-14 items-center justify-center rounded-full bg-cyan-600 text-white sm:h-16 sm:w-16">
+                <MapPin className="h-5 w-5 sm:h-6 sm:w-6" />
+              </div>
+
+              <div>
+                <h4 className="text-base font-bold text-slate-700 sm:text-lg">
+                  Head Office
+                </h4>
+
+                <p className="text-sm text-slate-700 sm:text-base">
+                  Mumbai, India
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Right */}
+        <div className="order-1 lg:order-2">
+          <ContactForm />
+        </div>
+      </div>
+    </Section>
+  );
+}
