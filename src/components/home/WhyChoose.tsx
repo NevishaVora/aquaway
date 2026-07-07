@@ -51,7 +51,7 @@ const reasons = [
 
 export default function WhyChoose() {
   return (
-    <Section id="why-choose" className="scroll-mt-24 bg-slate-950 text-white">
+    <Section id="why-choose" className="scroll-mt-24 bg-[#0A5D8C] text-white">
 
       <SectionTitle
         badge="Why Choose Us"
@@ -68,9 +68,9 @@ export default function WhyChoose() {
           return (
             <div
               key={item.title}
-              className="rounded-3xl border border-slate-800 bg-slate-900 p-8 transition hover:-translate-y-2 hover:border-cyan-500"
+              className="rounded-3xl border border-white/15 bg-white/10 p-8 transition hover:-translate-y-2 hover:border-[#52DD48]"
             >
-              <div className="mb-6 flex h-16 w-16 items-center justify-center rounded-2xl bg-cyan-500 text-white">
+              <div className="mb-6 flex h-16 w-16 items-center justify-center rounded-2xl bg-[#52DD48] text-white">
                 <Icon size={28} />
               </div>
 
@@ -78,7 +78,7 @@ export default function WhyChoose() {
                 {item.title}
               </h3>
 
-              <p className="mt-4 text-slate-400 leading-7">
+              <p className="mt-4 leading-7 text-white/80">
                 {item.description}
               </p>
             </div>

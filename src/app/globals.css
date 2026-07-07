@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f7fcff;
+  --foreground: #14556e;
 }
 
 @theme inline {
@@ -12,15 +12,32 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+::selection {
+  background: rgba(12, 121, 177, 0.2);
+  color: #0a5d8c;
+}
+
+.text-slate-400 { color: rgba(20, 85, 110, 0.6) !important; }
+.text-slate-500 { color: rgba(20, 85, 110, 0.7) !important; }
+.text-slate-600 { color: rgba(20, 85, 110, 0.82) !important; }
+.text-slate-700 { color: #14556e !important; }
+.text-slate-800 { color: #0a5d8c !important; }
+.text-slate-900 { color: #0a5d8c !important; }
+.text-gray-700 { color: #14556e !important; }
+.text-gray-800 { color: #0a5d8c !important; }
+
+.bg-slate-50 { background-color: #f7fcff !important; }
+.bg-slate-100 { background-color: #eaf7ff !important; }
+.bg-slate-900 { background-color: #0a5d8c !important; }
+.bg-slate-950 { background-color: #0c79b1 !important; }
+.bg-white { background-color: #f7fcff !important; }
+
+.border-slate-100 { border-color: rgba(12, 121, 177, 0.15) !important; }
+.border-slate-200 { border-color: rgba(12, 121, 177, 0.2) !important; }
+.border-slate-800 { border-color: rgba(255, 255, 255, 0.2) !important; }

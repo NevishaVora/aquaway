@@ -18,8 +18,8 @@ export default function Button({
 }: ButtonProps) {
   const classes =
     variant === "primary"
-      ? "bg-gradient-to-r from-cyan-500 to-blue-600 text-white hover:shadow-xl"
-      : "border border-slate-300 bg-white text-slate-800 hover:bg-slate-100";
+      ? "bg-gradient-to-r from-[#0C79B1] to-[#52DD48] text-white shadow-[0_10px_30px_rgba(12,121,177,0.2)] hover:shadow-[0_14px_35px_rgba(82,221,72,0.2)]"
+      : "border border-[#0C79B1]/20 bg-[#F7FCFF] text-[#0C79B1] hover:bg-[#0C79B1]/10";
 
   if (href) {
     return (

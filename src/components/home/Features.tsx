@@ -80,7 +80,7 @@ export default function Features() {
   }, [startIndex]);
 
   return (
-    <Section id="features" className="scroll-mt-24 bg-slate-50">
+    <Section id="features" className="scroll-mt-24 bg-[#F7FCFF]">
       <SectionTitle
         badge="Why Choose Aquaway"
         title="Technology That Protects"
@@ -92,14 +92,14 @@ export default function Features() {
       <div className="mt-10 mb-8 hidden justify-end gap-3 xl:flex">
         <button
           onClick={prevSlide}
-          className="flex h-12 w-12 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-700 shadow-md transition-all duration-300 hover:scale-105 hover:border-cyan-500 hover:bg-cyan-500 hover:text-white"
+          className="flex h-12 w-12 items-center justify-center rounded-full border border-[#0C79B1]/20 bg-white text-[#14556E] shadow-md transition-all duration-300 hover:scale-105 hover:border-[#0C79B1] hover:bg-[#0C79B1] hover:text-white"
         >
           <ChevronLeft size={22} />
         </button>
 
         <button
           onClick={nextSlide}
-          className="flex h-12 w-12 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-700 shadow-md transition-all duration-300 hover:scale-105 hover:border-cyan-500 hover:bg-cyan-500 hover:text-white"
+          className="flex h-12 w-12 items-center justify-center rounded-full border border-[#0C79B1]/20 bg-white text-[#14556E] shadow-md transition-all duration-300 hover:scale-105 hover:border-[#0C79B1] hover:bg-[#0C79B1] hover:text-white"
         >
           <ChevronRight size={22} />
         </button>
@@ -119,15 +119,15 @@ export default function Features() {
           group
           rounded-3xl
           border
-          border-slate-200
+          border-[#0C79B1]/15
           bg-white
           p-6
           shadow-sm
           transition-all
           duration-500
           hover:-translate-y-3
-          hover:border-cyan-500
-          hover:shadow-2xl
+          hover:border-[#0C79B1]
+          hover:shadow-[0_20px_50px_rgba(12,121,177,0.15)]
           sm:p-7
           lg:p-8
         "
@@ -141,11 +141,11 @@ export default function Features() {
             items-center
             justify-center
             rounded-2xl
-            bg-cyan-100
-            text-cyan-600
+            bg-[#0C79B1]/10
+            text-[#0C79B1]
             transition-all
             duration-300
-            group-hover:bg-cyan-500
+            group-hover:bg-[#0C79B1]
             group-hover:text-white
             sm:h-16
             sm:w-16
@@ -157,11 +157,11 @@ export default function Features() {
                   />
                 </div>
 
-                <h3 className="text-xl font-bold leading-snug text-slate-900 sm:text-2xl">
+                <h3 className="text-xl font-bold leading-snug text-[#0C79B1] sm:text-2xl">
                   {item.title}
                 </h3>
 
-                <p className="mt-3 text-[15px] leading-7 text-slate-600 sm:mt-4 sm:text-base sm:leading-8">
+                <p className="mt-3 text-[15px] leading-7 text-[#0C79B1] sm:mt-4 sm:text-base sm:leading-8">
                   {item.description}
                 </p>
               </div>
@@ -182,15 +182,15 @@ export default function Features() {
             group
             rounded-3xl
             border
-            border-slate-200
+            border-[#0C79B1]/15
             bg-white
             p-8
             shadow-sm
             transition-all
             duration-500
             hover:-translate-y-3
-            hover:border-cyan-500
-            hover:shadow-2xl
+            hover:border-[#0C79B1]
+            hover:shadow-[0_20px_50px_rgba(12,121,177,0.15)]
           "
                 >
                   <div
@@ -202,22 +202,22 @@ export default function Features() {
               items-center
               justify-center
               rounded-2xl
-              bg-cyan-100
-              text-cyan-600
+              bg-[#0C79B1]/10
+              text-[#0C79B1]
               transition-all
               duration-300
-              group-hover:bg-cyan-500
+              group-hover:bg-[#0C79B1]
               group-hover:text-white
             "
                   >
                     <Icon size={30} />
                   </div>
 
-                  <h3 className="text-2xl font-bold leading-snug text-slate-900">
+                  <h3 className="text-2xl font-bold leading-snug text-[#0C79B1]">
                     {item.title}
                   </h3>
 
-                  <p className="mt-4 text-base leading-8 text-slate-600">
+                  <p className="mt-4 text-base leading-8 text-[#0C79B1]">
                     {item.description}
                   </p>
                 </div>

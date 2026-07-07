@@ -19,12 +19,12 @@ export default function TestimonialCard({
 
       {/* Quote Icon */}
       <Quote
-        className="mb-4 text-cyan-500 lg:mb-5"
+        className="mb-4 text-[#0C79B1] lg:mb-5"
         size={32}
       />
 
       {/* Review */}
-      <p className="text-sm leading-7 text-slate-600 sm:text-[15px] md:text-base lg:leading-8">
+      <p className="text-sm leading-7 text-[#0C79B1]/80 sm:text-[15px] md:text-base lg:leading-8">
         {review}
       </p>
 
@@ -39,11 +39,11 @@ export default function TestimonialCard({
         />
 
         <div>
-          <h4 className="text-base font-bold text-slate-900 lg:text-lg">
+          <h4 className="text-base font-bold text-[#0C79B1] lg:text-lg">
             {name}
           </h4>
 
-          <p className="text-xs text-slate-500 sm:text-sm">
+          <p className="text-xs text-[#0C79B1]/70 sm:text-sm">
             {company}
           </p>
         </div>

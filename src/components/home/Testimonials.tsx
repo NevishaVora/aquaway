@@ -7,7 +7,7 @@ export default function Testimonials() {
   return (
     <Section
       id="testimonials"
-      className="scroll-mt-24 bg-slate-100"
+      className="scroll-mt-24 bg-[#EAF7FF]"
     >
       <SectionTitle
         badge="Customer Stories"

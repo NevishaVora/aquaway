@@ -48,9 +48,9 @@ const products = [
 
 export default function Footer() {
   return (
-    <footer className="bg-slate-950 text-white">
+    <footer className="bg-gray-50 text-gray-900">
       <Container>
-        <div className="grid gap-12 border-b border-slate-800 py-14 sm:py-16 lg:grid-cols-4 lg:py-20">
+        <div className="grid gap-12 border-b border-[#0C79B1] py-14 sm:py-16 lg:grid-cols-4 lg:py-20">
           {/* Company */}
 
           <div className="text-left">
@@ -59,13 +59,13 @@ export default function Footer() {
               className="inline-flex items-center justify-center lg:justify-start"
             >
               <img
-                src="/Images/nav-logo.jpg"
+                src="/Images/nav-logo1.png"
                 alt="AQUAS Logo"
-                className="h-16 w-20 object-cover sm:h-20 sm:w-24 lg:h-[74px] lg:w-[94px]"
+                className="h-16 w-20 object-cover sm:h-20 sm:w-24 lg:h-[84px] lg:w-[94px]"
               />
             </Link>
 
-            <p className="mt-6 text-sm leading-7 text-slate-400 sm:text-base sm:leading-8">
+            <p className="mt-6 text-sm leading-7 text-[#0C79B1] sm:text-base sm:leading-8">
               Pioneering water purification technology for healthier homes.
               Pure water, pure life - that's the Aquaway promise.
             </p>
@@ -73,21 +73,21 @@ export default function Footer() {
             <div className="mt-8 flex justify-start gap-4 lg:justify-start">
               <a
                 href="#"
-                className="flex h-10 w-10 items-center justify-center rounded-full bg-slate-800 transition hover:bg-cyan-500 sm:h-11 sm:w-11"
+                className="flex h-10 w-10 items-center justify-center rounded-full text-white transition bg-[#0C79B1] sm:h-11 sm:w-11"
               >
                 <FaFacebookF size={18} />
               </a>
 
               <a
                 href="#"
-                className="flex h-10 w-10 items-center justify-center rounded-full bg-slate-800 transition hover:bg-cyan-500 sm:h-11 sm:w-11"
+                className="flex h-10 w-10 items-center justify-center rounded-full text-white transition bg-[#0C79B1] sm:h-11 sm:w-11"
               >
                 <FaInstagram size={18} />
               </a>
 
               <a
                 href="#"
-                className="flex h-10 w-10 items-center justify-center rounded-full bg-slate-800 transition hover:bg-cyan-500 sm:h-11 sm:w-11"
+                className="flex h-10 w-10 items-center justify-center rounded-full text-white transition bg-[#0C79B1] sm:h-11 sm:w-11"
               >
                 <FaLinkedinIn size={18} />
               </a>
@@ -96,8 +96,8 @@ export default function Footer() {
 
           {/* Quick Links */}
 
-          <div className="text-left lg:text-left">
-            <h3 className="mb-6 text-xl font-bold">
+          <div className="text-left mt-4 lg:text-left">
+            <h3 className="mb-6 text-xl font-bold text-[#0C79B1]">
               Quick Links
             </h3>
 
@@ -106,7 +106,7 @@ export default function Footer() {
                 <Link
                   key={item.title}
                   href={item.href}
-                  className="flex items-center justify-start gap-2 text-slate-400 transition hover:text-cyan-400 lg:justify-start"
+                  className="flex items-center justify-start gap-2 transition text-[#0C79B1] lg:justify-start"
                 >
                   <ArrowUpRight size={16} />
                   {item.title}
@@ -117,8 +117,8 @@ export default function Footer() {
 
           {/* Products */}
 
-          <div className="text-left lg:text-left">
-            <h3 className="mb-6 text-xl font-bold">
+          <div className="text-left mt-4 lg:text-left">
+            <h3 className="mb-6 text-xl font-bold text-[#0C79B1]">
               Products
             </h3>
 
@@ -126,7 +126,7 @@ export default function Footer() {
               {products.map((item) => (
                 <p
                   key={item}
-                  className="text-slate-400"
+                  className="text-[#0C79B1]"
                 >
                   {item}
                 </p>
@@ -136,49 +136,49 @@ export default function Footer() {
 
           {/* Contact */}
 
-          <div className="mx-auto w-full max-w-sm lg:mx-0">
-            <h3 className="mb-6 text-left text-xl font-bold lg:text-left">
+          <div className="mx-auto mt-4  w-full max-w-sm lg:mx-0">
+            <h3 className="mb-6 text-left text-xl text-[#0C79B1] font-bold lg:text-left">
               Contact Info
             </h3>
 
             <div className="space-y-6">
               <div className="flex items-start gap-4">
-                <Phone className="mt-1 shrink-0 text-cyan-400" />
+                <Phone className="mt-1 shrink-0 text-[#0C79B1]" />
 
                 <div>
-                  <p className="font-semibold">
+                  <p className="font-semibold text-[#0C79B1]">
                     Phone
                   </p>
 
-                  <p className="text-sm text-slate-400 sm:text-base">
+                  <p className="text-sm text-[#0C79B1] sm:text-base">
                     +91 98765 43210
                   </p>
                 </div>
               </div>
 
               <div className="flex items-start gap-4">
-                <Mail className="mt-1 shrink-0 text-cyan-400" />
+                <Mail className="mt-1 shrink-0 text-[#0C79B1]" />
 
                 <div>
-                  <p className="font-semibold">
+                  <p className="font-semibold text-[#0C79B1]">
                     Email
                   </p>
 
-                  <p className="break-all text-sm text-slate-400 sm:text-base">
+                  <p className="break-all text-sm text-[#0C79B1] sm:text-base">
                     hello@aquaway.com
                   </p>
                 </div>
               </div>
 
               <div className="flex items-start gap-4">
-                <MapPin className="mt-1 shrink-0 text-cyan-400" />
+                <MapPin className="mt-1 shrink-0 text-[#0C79B1]" />
 
                 <div>
-                  <p className="font-semibold">
+                  <p className="font-semibold text-[#0C79B1]">
                     Address
                   </p>
 
-                  <p className="text-sm text-slate-400 sm:text-base">
+                  <p className="text-sm text-[#0C79B1] sm:text-base">
                     Mumbai, India
                   </p>
                 </div>
@@ -189,7 +189,7 @@ export default function Footer() {
 
         {/* Bottom */}
 
-        <div className="flex flex-col items-center justify-between gap-5 py-6 text-center text-sm text-slate-500 sm:text-base lg:flex-row lg:py-8">
+        <div className="flex flex-col items-center justify-between gap-5 py-6 text-center text-sm text-[#0C79B1] sm:text-base lg:flex-row lg:py-8">
           <p>
             © 2026 Aquaway Technology. All Rights Reserved.
           </p>
@@ -197,14 +197,14 @@ export default function Footer() {
           <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6">
             <Link
               href="#"
-              className="transition hover:text-cyan-400"
+              className="transition hover:text-[#52DD48]"
             >
               Privacy Policy
             </Link>
 
             <Link
               href="#"
-              className="transition hover:text-cyan-400"
+              className="transition hover:text-[#52DD48]"
             >
               Terms & Conditions
             </Link>

@@ -5,7 +5,7 @@ import { industries } from "../../data/industries";
 
 export default function Industries() {
   return (
-    <Section className="bg-slate-50">
+    <Section className="bg-[#F7FCFF]">
 
       <SectionTitle
         badge="Industries We Serve"

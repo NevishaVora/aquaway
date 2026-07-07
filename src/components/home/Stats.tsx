@@ -32,7 +32,7 @@ const stats = [
 
 export default function Stats() {
   return (
-    <Section className="bg-gradient-to-r from-cyan-600 to-blue-700">
+    <Section className="bg-gradient-to-r from-[#0C79B1] to-[#52DD48]">
       <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-6 lg:grid-cols-4 lg:gap-8">
         {stats.map((item) => {
           const Icon = item.icon;
@@ -65,7 +65,7 @@ export default function Stats() {
                   justify-center
                   rounded-full
                   bg-white
-                  text-cyan-600
+                  text-[#0C79B1]
                   sm:mb-5
                   sm:h-16
                   sm:w-16
@@ -82,7 +82,7 @@ export default function Stats() {
                 {item.value}
               </h2>
 
-              <p className="mt-2 text-sm text-cyan-100 sm:mt-3 sm:text-base lg:text-lg">
+              <p className="mt-2 text-sm text-[#EAF7FF] sm:mt-3 sm:text-base lg:text-lg">
                 {item.title}
               </p>
             </div>

@@ -36,7 +36,7 @@ export default function Navbar() {
 
   return (
     <>
-      <header className="sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur-xl">
+      <header className="sticky top-0 z-50 border-b border-[#0C79B1]/15 bg-[#F7FCFF]/95 backdrop-blur-xl">
         <Container>
           <div className="grid h-[70px] sm:h-[78px] lg:h-[88px] grid-cols-[auto_1fr_auto] items-center gap-4 sm:gap-6 lg:gap-10">
 
@@ -47,7 +47,7 @@ export default function Navbar() {
               className="flex items-center whitespace-nowrap"
             >
               <img
-                src="/Images/nav-logo.jpg"
+                src="/Images/nav-logo1.png"
                 alt="AQUAS Logo"
                 className="h-[52px] w-[66px] object-cover sm:h-[60px] sm:w-[76px] lg:h-[74px] lg:w-[94px]"
               />
@@ -61,7 +61,7 @@ export default function Navbar() {
                   <Link
                     key={item.name}
                     href={item.href}
-                    className="text-[17px] font-medium text-slate-700 transition-all duration-300 hover:text-cyan-600"
+                    className="text-[17px] font-medium transition-all duration-300 text-[#0C79B1]"
                   >
                     {item.name}
                   </Link>
@@ -75,19 +75,19 @@ export default function Navbar() {
 
               <div className="flex items-center gap-3">
 
-                <div className="flex h-11 w-11 items-center justify-center rounded-full bg-cyan-50">
+                <div className="flex h-11 w-11 items-center justify-center rounded-full bg-[#0C79B1]/10">
                   <Phone
                     size={18}
-                    className="text-cyan-600"
+                    className="text-[#0C79B1]"
                   />
                 </div>
 
                 <div>
-                  <p className="text-xs text-slate-500">
+                  <p className="text-xs text-[#14556E]/70">
                     Call Anytime
                   </p>
 
-                  <p className="text-base font-semibold text-slate-900">
+                  <p className="text-base font-semibold text-[#0A5D8C]">
                     1800-123-AQUA
                   </p>
                 </div>
@@ -106,7 +106,7 @@ export default function Navbar() {
               <button
                 onClick={() => setOpen(true)}
                 aria-label="Open Menu"
-                className="flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 bg-white text-slate-700 shadow-sm transition-all duration-300 hover:border-cyan-500 hover:bg-cyan-50 hover:text-cyan-600 active:scale-95 sm:h-11 sm:w-11"
+                className="flex h-10 w-10 items-center justify-center rounded-xl border border-[#0C79B1]/15 bg-white text-[#0C79B1] shadow-sm transition-all duration-300 hover:border-[#0C79B1] hover:bg-[#0C79B1]/10 active:scale-95 sm:h-11 sm:w-11"
               >
                 <Menu size={22} />
               </button>
