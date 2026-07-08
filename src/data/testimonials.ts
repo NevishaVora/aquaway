@@ -2,25 +2,25 @@ export const testimonials = [
   {
     id: 1,
     name: "Rajesh Patel",
-    company: "ABC Industries",
+    company: "Hyderabad",
     review:
-      "The Aquaway Pro+ has transformed our water quality completely. My kids love drinking water now, and I have peace of mind knowing they're drinking pure, healthy water.",
+      "We've been using the Aquaway Pro+ for about 8 months. The water tastes much better, and the installation was completed on time. So far, it's been working without any issues.",
     image: "/Images/ts-1.jpg",
   },
   {
     id: 2,
     name: "Amit Sharma",
-    company: "Shree Chemicals",
+    company: "Nizamabad",
     review:
-      "Exceptional service and product quality. The installation was seamless, and the smart alerts feature helps me track filter health effortlessly. Highly recommended!",
+      "I chose Aquaway after comparing a few brands. The purifier has been easy to maintain, and the service team was helpful during installation. Overall, I'm satisfied with the purchase.",
     image: "/Images/ts-2.jpg",
   },
   {
     id: 3,
     name: "Priya Mehta",
-    company: "Green Foods",
+    company: "Vijaywada",
     review:
-      "We've been using Aquaway for 2 years now. The water tastes great, and the after-sales support is excellent. Best investment for our family's health!",
+      "Our family has been using this purifier for over a year. The water quality has been consistently good, and filter replacement has been simple. It's been a reliable choice for our home.",
     image: "/Images/ts-3.jpg",
   },
 ];

@@ -120,11 +120,14 @@ export default function MobileMenu({
           </div>
 
           {/* Button */}
-
-          <Button className="mt-8 w-full py-3">
-            Book Demo
-          </Button>
-
+          <Link
+            href="/#contact"
+            onClick={() => setOpen(false)}
+          >
+            <Button className="mt-8 w-full py-3">
+              Book Demo
+            </Button>
+          </Link>
         </div>
       </div>
     </>
