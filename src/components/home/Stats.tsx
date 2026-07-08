@@ -1,30 +1,36 @@
 "use client";
 
-import { Factory, Users, Award, Droplets } from "lucide-react";
+import {
+  ShieldCheck,
+  Droplets,
+  Wrench,
+  BadgeCheck,
+  Award,
+} from "lucide-react";
 import Section from "../common/Section";
 
 const stats = [
   {
     id: 1,
-    icon: Factory,
-    value: "50K+",
-    title: "Happy Customers",
+    icon: ShieldCheck,
+    value: "50,000+",
+    title: "Happy Homes",
   },
   {
     id: 2,
-    icon: Users,
-    value: "4.8★",
-    title: "Average Rating",
+    icon: Droplets,
+    value: "99.99%",
+    title: "Purification Rate",
   },
   {
     id: 3,
-    icon: Award,
+    icon: Wrench,
     value: "15+",
     title: "Years Experience",
   },
   {
     id: 4,
-    icon: Droplets,
+    icon: BadgeCheck,
     value: "100+",
     title: "Service Centers",
   },
@@ -32,62 +38,74 @@ const stats = [
 
 export default function Stats() {
   return (
-    <Section className="bg-gradient-to-r from-[#0C79B1] to-[#52DD48]">
-      <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-6 lg:grid-cols-4 lg:gap-8">
-        {stats.map((item) => {
-          const Icon = item.icon;
+    <Section className="py-10 bg-white">
+      <div
+        className="
+          relative
+          overflow-hidden
+          rounded-[24px]
+          bg-[#0A2D73]
+          border border-white/10
+          shadow-xl
+        "
+      >
+        {/* Background Glow */}
+        <div className="absolute inset-0 pointer-events-none">
+          <div className="absolute -left-24 top-0 h-72 w-72 rounded-full bg-cyan-500/10 blur-3xl" />
+          <div className="absolute right-0 bottom-0 h-72 w-72 rounded-full bg-sky-400/10 blur-3xl" />
+        </div>
 
-          return (
-            <div
-              key={item.id}
-              className="
-                rounded-2xl
-                bg-white/10
-                p-5
-                text-center
-                backdrop-blur-lg
-                transition-all
-                duration-300
-                hover:bg-white/15
-                sm:rounded-3xl
-                sm:p-6
-                lg:p-8
-              "
-            >
+        <div className="relative grid grid-cols-2 lg:grid-cols-4">
+          {stats.map((item, index) => {
+            const Icon = item.icon;
+
+            return (
               <div
-                className="
-                  mx-auto
-                  mb-4
+                key={item.id}
+                className={`
                   flex
-                  h-14
-                  w-14
+                  flex-col
                   items-center
                   justify-center
-                  rounded-full
-                  bg-white
-                  text-[#0C79B1]
-                  sm:mb-5
-                  sm:h-16
-                  sm:w-16
-                  lg:mb-6
-                "
+                  px-5
+                  py-8
+                  text-center
+
+                  ${
+                    index !== stats.length - 1
+                      ? "lg:border-r lg:border-white/10"
+                      : ""
+                  }
+
+                  ${
+                    index === 0 || index === 2
+                      ? "border-r border-white/10 lg:border-r"
+                      : ""
+                  }
+
+                  ${
+                    index < 2
+                      ? "border-b border-white/10 lg:border-b-0"
+                      : ""
+                  }
+                `}
               >
                 <Icon
-                  className="h-7 w-7 sm:h-8 sm:w-8"
+                  className="mb-3 h-7 w-7 text-cyan-400"
                   strokeWidth={2}
                 />
+
+                <h2 className="text-3xl font-bold text-cyan-400 lg:text-4xl">
+                  {item.value}
+                </h2>
+
+                <p className="mt-2 text-sm font-medium text-white lg:text-lg">
+                  {item.title}
+                </p>
               </div>
-
-              <h2 className="text-2xl font-bold text-white sm:text-3xl">
-                {item.value}
-              </h2>
-
-              <p className="mt-2 text-sm text-[#EAF7FF] sm:mt-3 sm:text-base lg:text-lg">
-                {item.title}
-              </p>
-            </div>
-          );
-        })}
+            );
+          })}
+        </div>
       </div>
     </Section>
   );
