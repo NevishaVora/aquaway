@@ -1,7 +1,7 @@
 export const products = [
   {
     id: 1,
-
+    slug: "hydrox",
     badge: "Best Seller",
     badgeColor: "blue",
 
@@ -55,7 +55,7 @@ export const products = [
   },
   {
     id: 2,
-
+    slug: "leo",
     badge: "New",
     badgeColor: "orange",
 
@@ -124,7 +124,7 @@ export const products = [
   },
   {
     id: 3,
-
+    slug: "alpha",
     badge: "Premium",
     badgeColor: "cyan",
 
@@ -198,7 +198,7 @@ export const products = [
   },
   {
     id: 4,
-
+    slug: "clearon",
     badge: "New",
     badgeColor: "green",
 
@@ -242,52 +242,120 @@ export const products = [
   },
   {
     id: 5,
-
+    slug: "eco-smart",
     badge: "New",
     badgeColor: "teal",
 
-    name: "Eco",
+    name: "Eco Smart",
 
-    subtitle: "Smart RO Water Purifier",
+    subtitle: "Compact Smart RO Water Purifier",
 
     variants: [
       {
         colorName: "Eco Smart",
-        color: "#16A34A", // Eco Green
+        color: "#ffffff",
         image: "/Images/eco-1.jpg",
       },
+    ],
+
+    description:
+      "Eco Smart is a compact and energy-efficient RO water purifier designed for small families. It delivers safe, great-tasting drinking water while consuming less power.",
+
+    rating: 4.6,
+
+    reviews: "986",
+
+    features: [
+      "RO + UV + UF Purification",
+      "7L Storage Tank",
+      "Energy Saving Mode",
+      "Compact Wall Mount Design",
+      "Food Grade ABS Body",
+    ],
+
+    price: "10,999",
+
+    oldPrice: "13,499",
+
+    buttonColor: "teal",
+  },
+  {
+    id: 6,
+    slug: "elite",
+    badge: "New",
+    badgeColor: "teal",
+
+    name: "Elite",
+
+    subtitle: "Premium RO Water Purifier",
+
+    variants: [
       {
         colorName: "Elite",
-        color: "#6B7280", // Metallic Grey
+        color: "#ffffff",
         image: "/Images/eco-2.jpg",
       },
+    ],
+
+    description:
+      "Elite offers advanced multi-stage purification with a premium finish. It is perfect for medium-sized families looking for superior water quality and modern aesthetics.",
+
+    rating: 4.8,
+
+    reviews: "1,245",
+
+    features: [
+      "RO + UV + UF + TDS Controller",
+      "Smart LED Display",
+      "10L Storage Tank",
+      "High Recovery Technology",
+      "Food Grade Tank",
+    ],
+
+    price: "13,999",
+
+    oldPrice: "16,999",
+
+    buttonColor: "teal",
+  },
+  {
+    id: 7,
+    slug: "ultra-plus",
+    badge: "New",
+    badgeColor: "teal",
+
+    name: "Ultra Plus",
+
+    subtitle: "Flagship Smart RO Water Purifier",
+
+    variants: [
       {
         colorName: "Ultra Plus",
-        color: "#1D4ED8", // Premium Blue
+        color: "#ffffff",
         image: "/Images/eco-3.jpg",
       },
     ],
 
     description:
-      "Advanced RO water purifier with smart purification technology and elegant design.",
+      "Ultra Plus is the flagship model featuring intelligent purification, large storage capacity, and a premium design. Built for larger families who want the best performance.",
 
-    rating: 4.8,
+    rating: 4.9,
 
-    reviews: "1,120",
+    reviews: "1,768",
 
     features: [
-      "RO + UV + UF",
-      "Smart Display",
-      "Energy Saving",
-      "High Storage",
-      "Food Grade Tank",
+      "RO + UV + UF + Copper Boost",
+      "Digital Smart Display",
+      "12L Storage Tank",
+      "Mineral Enhancer Technology",
+      "Auto Filter Change Indicator",
     ],
 
-    price: "12,999",
+    price: "16,999",
 
-    oldPrice: "15,999",
+    oldPrice: "20,999",
 
     buttonColor: "teal",
-  }
+  },
 
 ];

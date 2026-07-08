@@ -16,6 +16,7 @@ interface ProductVariant {
 }
 
 interface ProductProps {
+   slug: string;
   badge: string;
   badgeColor: string;
 
@@ -38,6 +39,7 @@ interface ProductProps {
 }
 
 export default function ProductCard({
+  slug,
   badge,
   badgeColor,
   name,
@@ -123,7 +125,7 @@ export default function ProductCard({
 
         {/* Selected Color */}
 
-        <div className="absolute bottom-5 left-1/2 -translate-x-1/2 rounded-full bg-white px-5 py-2 shadow-lg">
+        <div className="absolute bottom-1 left-1/2 -translate-x-1/2 rounded-full bg-white px-5 py-2 shadow-lg">
           <p className="text-sm font-semibold text-[#0C79B1]">
             {selectedVariant.colorName}
           </p>
@@ -254,7 +256,7 @@ export default function ProductCard({
         {/* Button */}
 
         <Link
-          href=""
+          href={`/products/${slug}`}
           className={`flex w-full items-center justify-center gap-2 rounded-xl px-5 py-3.5 text-base font-semibold text-white transition hover:scale-[1.02] sm:px-6 sm:py-4 sm:text-lg ${buttonClass}`}
         >
           Learn More

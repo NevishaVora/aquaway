@@ -94,9 +94,11 @@ export default function Navbar() {
 
               </div>
 
-              <Button className="px-8 py-3">
-                Book Demo
-              </Button>
+              <Link href="/#contact">
+                <Button className="px-8 py-3">
+                  Book Demo
+                </Button>
+              </Link>
 
             </div>
 

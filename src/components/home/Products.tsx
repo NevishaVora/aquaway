@@ -27,6 +27,7 @@ export default function Products() {
         {products.map((item) => (
           <ProductCard
             key={item.id}
+            slug={item.slug}
             badge={item.badge}
             badgeColor={item.badgeColor}
             name={item.name}
