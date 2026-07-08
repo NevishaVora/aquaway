@@ -43,7 +43,7 @@ export default function Contact() {
                 </h4>
 
                 <p className="text-sm text-[#0C79B1]/80 sm:text-base">
-                  1800-123-AQUA
+                  +91 8926189189
                 </p>
               </div>
             </div>
@@ -60,7 +60,7 @@ export default function Contact() {
                 </h4>
 
                 <p className="break-all text-sm text-[#0C79B1]/80 sm:text-base">
-                  hello@aquaway.com
+                  aquawaytechnologies1@gmail.com
                 </p>
               </div>
             </div>
