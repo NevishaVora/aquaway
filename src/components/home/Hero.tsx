@@ -38,14 +38,14 @@ export default function Hero() {
             {/* Buttons */}
             <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:justify-center lg:justify-start">
               <Link
-                href="/"
+                href="/#products"
                 className="w-full rounded-full bg-[#0C79B1] px-8 py-4 text-center font-semibold text-white transition hover:bg-[#0A5D8C] sm:w-auto"
               >
                 Explore Products
               </Link>
 
               <Link
-                href="/"
+                href="/#contact"
                 className="w-full rounded-full border border-white/30 px-8 py-4 text-center font-semibold text-white transition hover:bg-[#52DD48] hover:text-white sm:w-auto"
               >
                 Book Free Demo
@@ -80,7 +80,7 @@ export default function Hero() {
           <div className="relative mx-auto w-full max-w-md sm:max-w-lg lg:max-w-none">
             <div className="overflow-hidden">
               <Image
-                src="/Images/hero-1.jpg"
+                src="/Images/hero-2.jpg"
                 alt="Water Treatment Plant"
                 width={600}
                 height={650}
