@@ -5,28 +5,28 @@ export const products = [
     badge: "Best Seller",
     badgeColor: "blue",
 
-    name: "Industrial RO Plant",
+    name: "Hydrox",
 
-    subtitle: "Premium Water Treatment",
+    subtitle: "Premium RO Water Purifier",
 
     variants: [
       {
-        colorName: "White",
+        colorName: "Candy White blue",
         color: "#ffffff",
         image: "/Images/pr-1.jpg",
       },
       {
-        colorName: "Grey",
+        colorName: "Steel Grey",
         color: "#9CA3AF",
         image: "/Images/bs-2.jpg",
       },
       {
-        colorName: "Green",
-        color: "#22C55E",
+        colorName: "Aqua Green",
+        color: "#00C4B3",
         image: "/Images/bs-3.jpg",
       },
       {
-        colorName: "Blue",
+        colorName: "Energy Blue",
         color: "#3B82F6",
         image: "/Images/bs-4.jpg",
       },
@@ -59,45 +59,45 @@ export const products = [
     badge: "New",
     badgeColor: "orange",
 
-    name: "Water Softener Plant",
+    name: "Leo",
 
-    subtitle: "Hard Water Solution",
+    subtitle: "Redefining Purity",
 
     variants: [
       {
-        colorName: "Gold",
+        colorName: "Copper Gold",
         color: "#F59E0B",
-        image: "/Images/n1.jpg",
+        image: "/Images/n11.jpeg",
       },
       {
-        colorName: "White",
+        colorName: "Apple White",
         color: "#FFFFFF",
-        image: "/Images/n2.jpg",
+        image: "/Images/n12.jpeg",
       },
       {
-        colorName: "Pink",
-        color: "#EC4899",
-        image: "/Images/n3.jpg",
+        colorName: "Puro Pink",
+        color: "#F472B6",
+        image: "/Images/n13.jpeg",
       },
       {
-        colorName: "Orange",
-        color: "#FB923C",
-        image: "/Images/n4.jpg",
+        colorName: "Spiritual Gold",
+        color: "#D4AF37",
+        image: "/Images/n14.jpeg",
       },
       {
-        colorName: "Grey",
+        colorName: "Matt Grey",
         color: "#9CA3AF",
-        image: "/Images/n5.jpg",
+        image: "/Images/n15.jpeg",
       },
       {
-        colorName: "Yellow",
-        color: "#EAB308",
-        image: "/Images/n6.jpg",
+        colorName: "Premium Silver",
+        color: "#C0C0C0",
+        image: "/Images/n16.jpeg",
       },
       {
-        colorName: "Black",
-        color: "#4B5563",
-        image: "/Images/n7.jpg",
+        colorName: "Matt Black",
+        color: "#000000",
+        image: "/Images/n17.jpeg",
       },
     ],
 
@@ -128,9 +128,9 @@ export const products = [
     badge: "Premium",
     badgeColor: "cyan",
 
-    name: "DM Water Plant",
+    name: "Alpha",
 
-    subtitle: "Ultra Pure Water",
+    subtitle: "Dive into a sea of style",
 
     variants: [
       {
@@ -139,38 +139,38 @@ export const products = [
         image: "/Images/pr-3.jpg",
       },
       {
-        colorName: "Yellow",
+        colorName: "Spritiual Gold",
         color: "#FBBF24",
         image: "/Images/p1.jpg",
       },
       {
-        colorName: "Pink",
-        color: "#EC4899",
+        colorName: "Puro Pink",
+        color: "#F472B6",
         image: "/Images/p2.jpg",
       },
       {
-        colorName: "Black",
+        colorName: "Metallic Black",
         color: "#111827",
         image: "/Images/p3.jpg",
       },
       {
-        colorName: "Orange",
+        colorName: "Copper Gold",
         color: "#FB923C",
         image: "/Images/p4.jpg",
       },
       {
-        colorName: "White",
+        colorName: "Metallic White",
         color: "#FFFFFF",
         image: "/Images/p5.jpg",
       },
       {
-        colorName: "Silver",
-        color: "#D1D5DB",
+        colorName: "Metallic Grey",
+        color: "#9CA3AF",
         image: "/Images/p6.jpg",
       },
       {
-        colorName: "Grey",
-        color: "#6B7280",
+        colorName: "Premium Silver",
+        color: "#C0C0C0",
         image: "/Images/p8.jpg",
       },
     ],
@@ -195,132 +195,99 @@ export const products = [
     oldPrice: "29,999",
 
     buttonColor: "cyan",
+  },
+  {
+    id: 4,
+
+    badge: "New",
+    badgeColor: "green",
+
+    name: "Clearon",
+
+    subtitle: "Domestic RO Water Purifier",
+
+    variants: [
+      {
+        colorName: "White",
+        color: "#FFFFFF",
+        image: "/Images/cl-2.jpeg",
+      },
+      {
+        colorName: "Black",
+        color: "#111111",
+        image: "/Images/cl-1.jpeg",
+      },
+    ],
+
+    description:
+      "Elegant wall-mounted RO water purifier with advanced purification technology, premium storage tank and modern design for home use.",
+
+    rating: 4.9,
+
+    reviews: "1,254",
+
+    features: [
+      "RO + UV + UF Purification",
+      "Food Grade Storage Tank",
+      "Smart LED Indicators",
+      "Wall Mount Design",
+      "Low Power Consumption",
+    ],
+
+    price: "8,999",
+
+    oldPrice: "11,999",
+
+    buttonColor: "green",
+  },
+  {
+    id: 5,
+
+    badge: "New",
+    badgeColor: "teal",
+
+    name: "Eco",
+
+    subtitle: "Smart RO Water Purifier",
+
+    variants: [
+      {
+        colorName: "Eco Smart",
+        color: "#16A34A", // Eco Green
+        image: "/Images/eco-1.jpg",
+      },
+      {
+        colorName: "Elite",
+        color: "#6B7280", // Metallic Grey
+        image: "/Images/eco-2.jpg",
+      },
+      {
+        colorName: "Ultra Plus",
+        color: "#1D4ED8", // Premium Blue
+        image: "/Images/eco-3.jpg",
+      },
+    ],
+
+    description:
+      "Advanced RO water purifier with smart purification technology and elegant design.",
+
+    rating: 4.8,
+
+    reviews: "1,120",
+
+    features: [
+      "RO + UV + UF",
+      "Smart Display",
+      "Energy Saving",
+      "High Storage",
+      "Food Grade Tank",
+    ],
+
+    price: "12,999",
+
+    oldPrice: "15,999",
+
+    buttonColor: "teal",
   }
-  // {
-  //   id: 4,
 
-  //   badge: "Popular",
-  //   badgeColor: "green",
-
-  //   name: "Ultrafiltration System",
-
-  //   subtitle: "Advanced UF Technology",
-
-  //   image: "/assets/images/products/uf.png",
-
-  //   imageLabel: "Matte White",
-
-  //   description:
-  //     "Efficient membrane filtration for superior water quality.",
-
-  //   colors: [
-  //     "#22C55E",
-  //     "#FFFFFF",
-  //     "#3B82F6",
-  //     "#6B7280",
-  //   ],
-
-  //   rating: 4.8,
-
-  //   reviews: "2,845",
-
-  //   features: [
-  //     "UF Membrane",
-  //     "High Flow",
-  //     "Chemical Free",
-  //     "Easy Maintenance",
-  //     "Long Filter Life",
-  //   ],
-
-  //   price: "14,999",
-
-  //   oldPrice: "18,999",
-
-  //   buttonColor: "green",
-  // },
-  // {
-  //   id: 5,
-
-  //   badge: "Industrial",
-  //   badgeColor: "purple",
-
-  //   name: "ETP Plant",
-
-  //   subtitle: "Wastewater Treatment",
-
-  //   image: "/assets/images/products/etp.png",
-
-  //   imageLabel: "Industrial Grey",
-
-  //   description:
-  //     "Industrial effluent treatment system for wastewater management.",
-
-  //   colors: [
-  //     "#9333EA",
-  //     "#6B7280",
-  //     "#FFFFFF",
-  //     "#0EA5E9",
-  //   ],
-
-  //   rating: 4.9,
-
-  //   reviews: "1,284",
-
-  //   features: [
-  //     "Zero Liquid Discharge",
-  //     "Automatic Operation",
-  //     "Energy Efficient",
-  //     "Heavy Duty",
-  //     "Low Maintenance",
-  //   ],
-
-  //   price: "35,999",
-
-  //   oldPrice: "42,999",
-
-  //   buttonColor: "purple",
-  // },
-  // {
-  //   id: 6,
-
-  //   badge: "Eco",
-
-  //   badgeColor: "emerald",
-
-  //   name: "STP Plant",
-
-  //   subtitle: "Sewage Water Treatment",
-
-  //   image: "/assets/images/products/stp.png",
-
-  //   imageLabel: "Eco Green",
-
-  //   description:
-  //     "Modern sewage treatment plant for residential and commercial projects.",
-
-  //   colors: [
-  //     "#10B981",
-  //     "#FFFFFF",
-  //     "#6B7280",
-  //     "#84CC16",
-  //   ],
-
-  //   rating: 4.7,
-
-  //   reviews: "965",
-
-  //   features: [
-  //     "Eco Friendly",
-  //     "Automatic Process",
-  //     "Compact Design",
-  //     "Odor Control",
-  //     "High Efficiency",
-  //   ],
-
-  //   price: "29,999",
-
-  //   oldPrice: "36,999",
-
-  //   buttonColor: "emerald",
-  // },
 ];

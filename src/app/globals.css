@@ -41,3 +41,11 @@ body {
 .border-slate-100 { border-color: rgba(12, 121, 177, 0.15) !important; }
 .border-slate-200 { border-color: rgba(12, 121, 177, 0.2) !important; }
 .border-slate-800 { border-color: rgba(255, 255, 255, 0.2) !important; }
+
+.product-prev,
+.product-next {
+  transition: 0.3s;
+}
+
+
+
