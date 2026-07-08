@@ -110,11 +110,11 @@ export default function Hero() {
               <div className="rounded-2xl md:rounded-3xl border border-white/10 bg-white/10 p-5 md:p-6 backdrop-blur-xl transition-all duration-500 hover:-translate-y-2">
 
                 <h2 className="text-2xl md:text-3xl font-bold text-cyan-300">
-                  5 Year
+                  50+ Year
                 </h2>
 
                 <p className="mt-2 text-sm md:text-base text-white/90">
-                  Warranty
+                  Happy Homes
                 </p>
 
               </div>

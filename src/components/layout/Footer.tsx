@@ -29,7 +29,7 @@ const quickLinks = [
   },
   {
     title: "Testimonial",
-     href: "/#testimonials",
+    href: "/#testimonials",
   },
   {
     title: "Contact",
@@ -38,12 +38,34 @@ const quickLinks = [
 ];
 
 const products = [
-  "Industrial RO Plant",
-  "DM Plant",
-  "Water Softener",
-  "Ultrafiltration",
-  "ETP Plant",
-  "STP Plant",
+  {
+    name: "Hydrox",
+    slug: "hydrox",
+  },
+  {
+    name: "Leo",
+    slug: "leo",
+  },
+  {
+    name: "Alpha",
+    slug: "alpha",
+  },
+  {
+    name: "Clearon",
+    slug: "clearon",
+  },
+  {
+    name: "Eco Smart",
+    slug: "eco-smart",
+  },
+  {
+    name: "Elite",
+    slug: "elite",
+  },
+  {
+    name: "Ultra Plus",
+    slug: "ultra-plus",
+  },
 ];
 
 export default function Footer() {
@@ -117,6 +139,8 @@ export default function Footer() {
 
           {/* Products */}
 
+          {/* Products */}
+
           <div className="text-left mt-4 lg:text-left">
             <h3 className="mb-6 text-xl font-bold text-[#0C79B1]">
               Products
@@ -124,16 +148,17 @@ export default function Footer() {
 
             <div className="space-y-4">
               {products.map((item) => (
-                <p
-                  key={item}
-                  className="text-[#0C79B1]"
+                <Link
+                  key={item.slug}
+                  href={`/products/${item.slug}`}
+                  className="flex items-center justify-start gap-2 text-[#0C79B1] transition hover:text-[#52DD48]"
                 >
-                  {item}
-                </p>
+                  <ArrowUpRight size={16} />
+                  {item.name}
+                </Link>
               ))}
             </div>
           </div>
-
           {/* Contact */}
 
           <div className="mx-auto mt-4  w-full max-w-sm lg:mx-0">
