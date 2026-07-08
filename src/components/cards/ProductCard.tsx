@@ -16,7 +16,7 @@ interface ProductVariant {
 }
 
 interface ProductProps {
-   slug: string;
+  slug: string;
   badge: string;
   badgeColor: string;
 
@@ -59,23 +59,23 @@ export default function ProductCard({
     badgeColor === "blue"
       ? "bg-[#0C79B1]"
       : badgeColor === "orange"
-      ? "bg-[#52DD48]"
-      : badgeColor === "cyan"
-      ? "bg-[#0C79B1]"
-      : badgeColor === "green"
-      ? "bg-[#52DD48]"
-      : "bg-[#0C79B1]";
+        ? "bg-[#52DD48]"
+        : badgeColor === "cyan"
+          ? "bg-[#0C79B1]"
+          : badgeColor === "green"
+            ? "bg-[#52DD48]"
+            : "bg-[#0C79B1]";
 
   const buttonClass =
     buttonColor === "blue"
       ? "bg-[#0C79B1] hover:bg-[#0A5D8C]"
       : buttonColor === "orange"
-      ? "bg-[#52DD48] hover:bg-[#40B83A]"
-      : buttonColor === "cyan"
-      ? "bg-[#0C79B1] hover:bg-[#0A5D8C]"
-      : buttonColor === "green"
-      ? "bg-[#52DD48] hover:bg-[#40B83A]"
-      : "bg-[#0C79B1] hover:bg-[#0A5D8C]";
+        ? "bg-[#52DD48] hover:bg-[#40B83A]"
+        : buttonColor === "cyan"
+          ? "bg-[#0C79B1] hover:bg-[#0A5D8C]"
+          : buttonColor === "green"
+            ? "bg-[#52DD48] hover:bg-[#40B83A]"
+            : "bg-[#0C79B1] hover:bg-[#0A5D8C]";
 
   return (
     <div
@@ -122,14 +122,6 @@ export default function ProductCard({
             xl:h-[350px]
           "
         />
-
-        {/* Selected Color */}
-
-        <div className="absolute bottom-1 left-1/2 -translate-x-1/2 rounded-full bg-white px-5 py-2 shadow-lg">
-          <p className="text-sm font-semibold text-[#0C79B1]">
-            {selectedVariant.colorName}
-          </p>
-        </div>
       </div>
 
       {/* Content */}
@@ -143,7 +135,11 @@ export default function ProductCard({
           <h3 className="mt-2 text-xl font-bold text-[#0C79B1] sm:text-2xl">
             {name}
           </h3>
-
+          <div className="mt-3 inline-flex rounded-full bg-[#0C79B1]/10 px-4 py-1.5">
+            <p className="text-sm font-semibold text-[#0C79B1]">
+              {selectedVariant.colorName}
+            </p>
+          </div>
           <p className="mt-3 text-sm leading-6 text-[#0C79B1] sm:text-base sm:leading-7">
             {description}
           </p>
@@ -162,11 +158,10 @@ export default function ProductCard({
                 key={index}
                 onClick={() => setSelectedVariant(variant)}
                 title={variant.colorName}
-                className={`relative h-9 w-9 rounded-full transition-all duration-300 ${
-                  selectedVariant.color === variant.color
+                className={`relative h-9 w-9 rounded-full transition-all duration-300 ${selectedVariant.color === variant.color
                     ? "scale-110 ring-2 ring-[#0C79B1] ring-offset-2"
                     : ""
-                }`}
+                  }`}
                 style={{
                   backgroundColor: variant.color,
                   border:

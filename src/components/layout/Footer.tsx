@@ -151,7 +151,7 @@ export default function Footer() {
                   </p>
 
                   <p className="text-sm text-[#0C79B1] sm:text-base">
-                    +91 98765 43210
+                    +91 8926189189
                   </p>
                 </div>
               </div>
@@ -165,7 +165,7 @@ export default function Footer() {
                   </p>
 
                   <p className="break-all text-sm text-[#0C79B1] sm:text-base">
-                    hello@aquaway.com
+                    aquawaytechnologies1@gmail.com
                   </p>
                 </div>
               </div>

@@ -8,7 +8,7 @@ import Products from "../components/home/Products";
 import Stats from "../components/home/Stats";
 import Testimonials from "../components/home/Testimonials";
 import WhyChoose from "../components/home/WhyChoose";
-
+import "../app/globals.css"
 
 export default function Home() {
   return (
