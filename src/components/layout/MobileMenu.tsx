@@ -98,8 +98,10 @@ export default function MobileMenu({
 
           {/* Phone */}
 
-          <div className="mt-8 flex items-center gap-3 rounded-xl bg-[#0C79B1]/10 p-4">
-
+          <a
+            href="tel:+918926189189"
+            className="mt-8 flex items-center gap-3 rounded-xl bg-[#0C79B1]/10 p-4 transition-colors hover:bg-[#0C79B1]/15"
+          >
             <div className="flex h-11 w-11 items-center justify-center rounded-full bg-white">
               <Phone
                 size={18}
@@ -113,11 +115,10 @@ export default function MobileMenu({
               </p>
 
               <p className="font-semibold text-[#0A5D8C]">
-                1800-123-AQUA
+                +91 8926189189
               </p>
             </div>
-
-          </div>
+          </a>
 
           {/* Button */}
           <Link

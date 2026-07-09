@@ -73,8 +73,10 @@ export default function Navbar() {
 
             <div className="hidden items-center gap-8 whitespace-nowrap lg:flex">
 
-              <div className="flex items-center gap-3">
-
+              <a
+                href="tel:+918926189189"
+                className="flex items-center gap-3"
+              >
                 <div className="flex h-11 w-11 items-center justify-center rounded-full bg-[#0C79B1]/10">
                   <Phone
                     size={18}
@@ -88,11 +90,10 @@ export default function Navbar() {
                   </p>
 
                   <p className="text-base font-semibold text-[#0A5D8C]">
-                    1800-123-AQUA
+                    +91 8926189189
                   </p>
                 </div>
-
-              </div>
+              </a>
 
               <Link href="/#contact">
                 <Button className="px-8 py-3">
