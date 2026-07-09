@@ -120,7 +120,7 @@ export const products = [
 
     oldPrice: "19,999",
 
-    buttonColor: "orange",
+    buttonColor: "blue",
   },
   {
     id: 3,
@@ -194,7 +194,7 @@ export const products = [
 
     oldPrice: "29,999",
 
-    buttonColor: "cyan",
+    buttonColor: "blue",
   },
   {
     id: 4,
@@ -238,7 +238,7 @@ export const products = [
 
     oldPrice: "11,999",
 
-    buttonColor: "green",
+    buttonColor: "blue",
   },
   {
     id: 5,
@@ -277,7 +277,7 @@ export const products = [
 
     oldPrice: "13,499",
 
-    buttonColor: "teal",
+    buttonColor: "blue",
   },
   {
     id: 6,
@@ -316,7 +316,7 @@ export const products = [
 
     oldPrice: "16,999",
 
-    buttonColor: "teal",
+    buttonColor: "blue",
   },
   {
     id: 7,
@@ -355,7 +355,7 @@ export const products = [
 
     oldPrice: "20,999",
 
-    buttonColor: "teal",
+    buttonColor: "blue",
   },
 
 ];
