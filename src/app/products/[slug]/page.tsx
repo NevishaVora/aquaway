@@ -129,59 +129,24 @@ export default async function ProductDetail({ params }: Props) {
               <div className="overflow-x-auto">
                 <table className="min-w-full">
                   <tbody>
-                    <tr className="border-b">
-                      <td className="py-3 pr-5 font-semibold whitespace-nowrap text-[#0C79B1]">
-                        Technology
-                      </td>
-                      <td className="py-3 text-[#0C79B1]">
-                        RO + UV + UF
-                      </td>
-                    </tr>
+                    {product.specifications.map((spec, index) => (
+                      <tr
+                        key={index}
+                        className={
+                          index !== product.specifications.length - 1
+                            ? "border-b border-gray-200"
+                            : ""
+                        }
+                      >
+                        <td className="py-3 pr-5 font-semibold whitespace-nowrap text-[#0C79B1] w-1/2">
+                          {spec.label}
+                        </td>
 
-                    <tr className="border-b">
-                      <td className="py-3 pr-5 font-semibold whitespace-nowrap text-[#0C79B1]">
-                        Storage Capacity
-                      </td>
-                      <td className="py-3 text-[#0C79B1]">
-                        10 Litres
-                      </td>
-                    </tr>
-
-                    <tr className="border-b">
-                      <td className="py-3 pr-5 font-semibold whitespace-nowrap text-[#0C79B1]">
-                        Installation
-                      </td>
-                      <td className="py-3 text-[#0C79B1]">
-                        Wall Mount
-                      </td>
-                    </tr>
-
-                    <tr className="border-b">
-                      <td className="py-3 pr-5 font-semibold whitespace-nowrap text-[#0C79B1]">
-                        Material
-                      </td>
-                      <td className="py-3 text-[#0C79B1]">
-                        Food Grade ABS
-                      </td>
-                    </tr>
-
-                    <tr className="border-b">
-                      <td className="py-3 pr-5 font-semibold whitespace-nowrap text-[#0C79B1]">
-                        Warranty
-                      </td>
-                      <td className="py-3 text-[#0C79B1]">
-                        1 Year
-                      </td>
-                    </tr>
-
-                    <tr>
-                      <td className="py-3 pr-5 font-semibold whitespace-nowrap text-[#0C79B1]">
-                        Service
-                      </td>
-                      <td className="py-3 text-[#0C79B1]">
-                        Free Installation
-                      </td>
-                    </tr>
+                        <td className="py-3 text-[#0C79B1]">
+                          {spec.value}
+                        </td>
+                      </tr>
+                    ))}
                   </tbody>
                 </table>
               </div>

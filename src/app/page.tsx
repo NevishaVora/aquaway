@@ -14,7 +14,7 @@ export default function Home() {
   return (
     <>
       <Hero />
-      {/* <About /> */}
+      <About />
       <Features />
       <Products />
       {/* <WhyChoose /> */}

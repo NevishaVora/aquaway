@@ -47,11 +47,18 @@ export const products = [
       "Energy Saving",
     ],
 
-    price: "18,999",
+    price: "20,000",
 
     oldPrice: "24,999",
 
     buttonColor: "blue",
+    specifications: [
+      { label: "Product Name", value: "Aquaway Hydrox" },
+      { label: "Quantity", value: "01 Pcs" },
+      { label: "Net Weight", value: "10 KG (Approx)" },
+      { label: "Box Dimensions", value: "420 × 295 × 510 mm" },
+      { label: "MRP", value: "₹20,000" },
+    ],
   },
   {
     id: 2,
@@ -99,6 +106,7 @@ export const products = [
         color: "#000000",
         image: "/Images/n17.jpeg",
       },
+
     ],
 
     description:
@@ -116,11 +124,18 @@ export const products = [
       "Easy Installation",
     ],
 
-    price: "15,999",
+    price: "14,999",
 
     oldPrice: "19,999",
 
     buttonColor: "blue",
+    specifications: [
+      { label: "Product Name", value: "Aquaway Leo" },
+      { label: "Quantity", value: "01 Pcs" },
+      { label: "Net Weight", value: "10 KG (Approx)" },
+      { label: "Box Dimensions", value: "370 × 295 × 470 mm" },
+      { label: "MRP", value: "₹14,999" },
+    ],
   },
   {
     id: 3,
@@ -190,11 +205,18 @@ export const products = [
       "Long Life Membrane",
     ],
 
-    price: "22,999",
+    price: "19,999",
 
     oldPrice: "29,999",
 
     buttonColor: "blue",
+    specifications: [
+      { label: "Product Name", value: "Aquaway Alpha" },
+      { label: "Quantity", value: "01 Pcs" },
+      { label: "Net Weight", value: "10 KG (Approx)" },
+      { label: "Box Dimensions", value: "406 × 275 × 485 mm" },
+      { label: "MRP", value: "₹19,999" },
+    ],
   },
   {
     id: 4,
@@ -239,6 +261,18 @@ export const products = [
     oldPrice: "11,999",
 
     buttonColor: "blue",
+    specifications: [
+      { label: "Product Name", value: "Aquaway Clearon" },
+      { label: "Mounting", value: "Wall Mounting / Countertop" },
+      {
+        label: "Suitable For",
+        value: "RO / UV / Copper / Alkaline (Optional) / Zinc"
+      },
+      { label: "Storage Capacity", value: "9 L (Approx)" },
+      { label: "Product Material", value: "ABS Food Grade Plastic (BPA Free)" },
+      { label: "Insect Proof Back Cover", value: "Yes" },
+      { label: "Non Breakable", value: "Yes" },
+    ],
   },
   {
     id: 5,
@@ -273,11 +307,18 @@ export const products = [
       "Food Grade ABS Body",
     ],
 
-    price: "10,999",
+    price: "14,999",
 
-    oldPrice: "13,499",
+    oldPrice: "16,499",
 
     buttonColor: "blue",
+    specifications: [
+      { label: "Product", value: "Eco Smart" },
+      { label: "Quantity", value: "01 Unit" },
+      { label: "Net Weight", value: "10 KG" },
+      { label: "Box Dimension", value: "455 × 280 × 595 mm" },
+      { label: "MRP", value: "₹14,999" },
+    ],
   },
   {
     id: 6,
@@ -312,11 +353,20 @@ export const products = [
       "Food Grade Tank",
     ],
 
-    price: "13,999",
+    price: "12,499",
 
     oldPrice: "16,999",
 
     buttonColor: "blue",
+    specifications: [
+      { label: "Product", value: "Aqua Way Elite" },
+      { label: "Flow Rate", value: "75 GPD" },
+      { label: "Voltage", value: "240V AC" },
+      { label: "Tank Capacity", value: "9 L" },
+      { label: "Weight", value: "10 KG" },
+      { label: "Size", value: "330 × 330 × 465 mm" },
+      { label: "MRP", value: "₹12,499" },
+    ],
   },
   {
     id: 7,
@@ -351,11 +401,18 @@ export const products = [
       "Auto Filter Change Indicator",
     ],
 
-    price: "16,999",
+    price: "15,999",
 
     oldPrice: "20,999",
 
     buttonColor: "blue",
+    specifications: [
+      { label: "Product", value: "Ultra Plus" },
+      { label: "Quantity", value: "01 Unit" },
+      { label: "Net Weight", value: "9.8 KG" },
+      { label: "Box Dimension", value: "465 × 320 × 515 mm" },
+      { label: "MRP", value: "₹15,999" },
+    ],
   },
 
 ];

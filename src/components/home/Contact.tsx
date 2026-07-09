@@ -66,8 +66,8 @@ export default function Contact() {
             </div>
 
             {/* Address */}
-            <div className="flex items-center gap-4 sm:gap-5">
-              <div className="flex h-14 w-14 items-center justify-center rounded-full bg-[#0C79B1] text-white sm:h-16 sm:w-16">
+            <div className="flex items-start gap-4 sm:gap-5">
+              <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-[#0C79B1] text-white sm:h-16 sm:w-16">
                 <MapPin className="h-5 w-5 sm:h-6 sm:w-6" />
               </div>
 
@@ -76,8 +76,10 @@ export default function Contact() {
                   Head Office
                 </h4>
 
-                <p className="text-sm text-[#0C79B1]/80 sm:text-base">
-                  Mumbai, India
+                <p className="mt-1 text-sm leading-7 text-[#0C79B1]/80 sm:text-base">
+                  # Shop No. 1, 2, 3, D.No. 8-15-106, Opp. Parking Gate,
+                  Vijayalaxmi Theatre (B.V.K. Multiplex), Sriramnagar,
+                  L.B. Nagar, Hyderabad.
                 </p>
               </div>
             </div>

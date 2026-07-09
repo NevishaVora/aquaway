@@ -101,8 +101,10 @@ export default function Footer() {
               </a>
 
               <a
-                href="#"
-                className="flex h-10 w-10 items-center justify-center rounded-full text-white transition bg-[#0C79B1] sm:h-11 sm:w-11"
+                href="https://www.instagram.com/aquaway_technologies?igsh=MTFuczltNTlvbzgxaw=="
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex h-10 w-10 items-center justify-center rounded-full bg-[#0C79B1] text-white transition sm:h-11 sm:w-11 hover:bg-[#52DD48]"
               >
                 <FaInstagram size={18} />
               </a>
@@ -203,8 +205,16 @@ export default function Footer() {
                     Address
                   </p>
 
-                  <p className="text-sm text-[#0C79B1] sm:text-base">
-                    Mumbai, India
+                  <p className="text-sm leading-7 text-[#0C79B1] sm:text-base">
+                    # Shop No. 1, 2, 3
+                    <br />
+                    D.No. 8-15-106
+                    <br />
+                    Opp. Parking Gate, Vijayalaxmi Theatre (B.V.K. Multiplex)
+                    <br />
+                    Sriramnagar, L.B. Nagar
+                    <br />
+                    Hyderabad
                   </p>
                 </div>
               </div>
