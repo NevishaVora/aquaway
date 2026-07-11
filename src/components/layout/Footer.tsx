@@ -10,6 +10,7 @@ import {
   FaFacebookF,
   FaInstagram,
   FaLinkedinIn,
+  FaYoutube,
 } from "react-icons/fa";
 
 import Container from "../common/Container";
@@ -22,6 +23,10 @@ const quickLinks = [
   {
     title: "Products",
     href: "/#products",
+  },
+  {
+    title: "Services",
+    href: "/#services",
   },
   {
     title: "Why Choose",
@@ -67,12 +72,29 @@ const products = [
     slug: "ultra-plus",
   },
 ];
-
+const services = [
+  {
+    name: "Installation",
+    href: "/#services",
+  },
+  {
+    name: "Maintenance",
+    href: "/#services",
+  },
+  {
+    name: "Water Testing",
+    href: "/#services",
+  },
+  {
+    name: "Consultation",
+    href: "/#services",
+  },
+];
 export default function Footer() {
   return (
     <footer className="bg-gray-50 text-gray-900">
       <Container>
-        <div className="grid gap-12 border-b border-[#0C79B1] py-14 sm:py-16 lg:grid-cols-4 lg:py-20">
+        <div className="grid gap-12 border-b border-[#0C79B1] py-14 sm:py-16 lg:grid-cols-5 lg:py-20">
           {/* Company */}
 
           <div className="text-left">
@@ -93,12 +115,6 @@ export default function Footer() {
             </p>
 
             <div className="mt-8 flex justify-start gap-4 lg:justify-start">
-              <a
-                href="#"
-                className="flex h-10 w-10 items-center justify-center rounded-full text-white transition bg-[#0C79B1] sm:h-11 sm:w-11"
-              >
-                <FaFacebookF size={18} />
-              </a>
 
               <a
                 href="https://www.instagram.com/aquaway_technologies?igsh=MTFuczltNTlvbzgxaw=="
@@ -110,10 +126,13 @@ export default function Footer() {
               </a>
 
               <a
-                href="#"
-                className="flex h-10 w-10 items-center justify-center rounded-full text-white transition bg-[#0C79B1] sm:h-11 sm:w-11"
+                href="https://youtube.com/@aquawaytechnologies?si=JTho3qQPchC7AFuQ"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="YouTube"
+                className="flex h-10 w-10 items-center justify-center rounded-full bg-[#0C79B1] text-white transition hover:bg-[#52DD48] sm:h-11 sm:w-11"
               >
-                <FaLinkedinIn size={18} />
+                <FaYoutube size={18} />
               </a>
             </div>
           </div>
@@ -154,6 +173,26 @@ export default function Footer() {
                   key={item.slug}
                   href={`/products/${item.slug}`}
                   className="flex items-center justify-start gap-2 text-[#0C79B1] transition hover:text-[#52DD48]"
+                >
+                  <ArrowUpRight size={16} />
+                  {item.name}
+                </Link>
+              ))}
+            </div>
+          </div>
+          {/* Services */}
+
+          <div className="text-left mt-4 lg:text-left">
+            <h3 className="mb-6 text-xl font-bold text-[#0C79B1]">
+              Services
+            </h3>
+
+            <div className="space-y-4">
+              {services.map((item) => (
+                <Link
+                  key={item.name}
+                  href={item.href}
+                  className="flex items-center gap-2 text-[#0C79B1] transition hover:text-[#52DD48]"
                 >
                   <ArrowUpRight size={16} />
                   {item.name}

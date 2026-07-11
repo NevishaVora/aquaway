@@ -414,5 +414,98 @@ export const products = [
       { label: "MRP", value: "₹15,999" },
     ],
   },
+  {
+    id: 8,
+    slug: "coral",
+    badge: "New",
+    badgeColor: "pink",
 
+    name: "Coral",
+
+    subtitle: "Premium Wall Mount RO Water Purifier",
+
+    variants: [
+      {
+        colorName: "white",
+        color: "#ffffff",
+        image: "/Images/c1.jpg",
+      },
+      {
+        colorName: "Sky Blue",
+        color: "#87CEEB",
+        image: "/Images/c2.jpg",
+      },
+      {
+        colorName: "Heritage Gold",
+        color: "#C8B273",
+        image: "/Images/c3.jpg",
+      },
+      {
+        colorName: "Rolex Green",
+        color: "#7BC96F",
+        image: "/Images/c4.jpg",
+      },
+    ],
+
+    description:
+      "Aquaway Coral is a stylish premium RO water purifier designed for wall mounting and countertop installation. It features a detachable storage tank, LED indicators, and food-grade ABS construction with attractive color options.",
+
+    rating: 4.9,
+
+    reviews: "1,980",
+
+    features: [
+      "Wall Mount & Countertop Installation",
+      "LED Indicator",
+      "Food Grade ABS Plastic Body",
+      "10L Storage Capacity",
+      "Detachable Tank",
+      "Available in 5 Premium Colours",
+    ],
+
+    price: "14,999",
+
+    oldPrice: "17,999",
+
+    buttonColor: "blue",
+
+    specifications: [
+      {
+        label: "Product Name",
+        value: "Aquaway Coral",
+      },
+      {
+        label: "Quantity",
+        value: "01 Pcs",
+      },
+      {
+        label: "Net Weight",
+        value: "10 KG",
+      },
+      {
+        label: "Box Dimensions",
+        value: "372 × 287 × 455 mm",
+      },
+      {
+        label: "Storage Capacity",
+        value: "10 L (Approx)",
+      },
+      {
+        label: "Material",
+        value: "Food Grade ABS Plastic",
+      },
+      {
+        label: "Installation",
+        value: "Wall Mount / Countertop",
+      },
+      {
+        label: "Tank",
+        value: "Detachable",
+      },
+      {
+        label: "MRP",
+        value: "₹14,999",
+      },
+    ],
+  },
 ];

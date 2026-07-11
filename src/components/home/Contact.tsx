@@ -83,6 +83,23 @@ export default function Contact() {
                 </p>
               </div>
             </div>
+
+            {/* Google Map */}
+            <div className="mt-8 overflow-hidden rounded-3xl border border-[#0C79B1]/10 shadow-lg">
+              <iframe
+                title="Aquaway Technologies Location"
+                src="https://www.google.com/maps?q=Vijayalaxmi+Theatre+LB+Nagar+Hyderabad&output=embed"
+                width="100%"
+                height="320"
+                style={{ border: 0 }}
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                allowFullScreen
+                className="w-full"
+              />
+            </div>
+
+          
           </div>
         </div>
 
