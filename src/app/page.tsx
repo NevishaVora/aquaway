@@ -9,6 +9,7 @@ import Stats from "../components/home/Stats";
 import Testimonials from "../components/home/Testimonials";
 import WhyChoose from "../components/home/WhyChoose";
 import "../app/globals.css"
+import Services from "../components/home/Services";
 
 export default function Home() {
   return (
@@ -18,6 +19,7 @@ export default function Home() {
       <Features />
       <Products />
       {/* <WhyChoose /> */}
+      <Services />
       <Stats />
       {/* <Process />
       <Industries /> */}

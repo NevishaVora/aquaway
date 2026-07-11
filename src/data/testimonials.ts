@@ -4,23 +4,23 @@ export const testimonials = [
     name: "Rajesh Patel",
     company: "Hyderabad",
     review:
-      "మేము గత 8 నెలలుగా Aquaway Pro+ ను ఉపయోగిస్తున్నాము. నీటి రుచి చాలా మెరుగ్గా ఉంది, అలాగే ఇన్‌స్టాలేషన్ కూడా సమయానికి పూర్తైంది. ఇప్పటివరకు ఎలాంటి సమస్యలు లేకుండా బాగా పనిచేస్తోంది.",
-    image: "/Images/ts-1.jpg",
+      "We have been using Aquaway Pro+ for the past 8 months. The water tastes much better, and the installation was completed on time. It has been working perfectly without any issues so far.",
+    image: "/Images/R4.jpg",
   },
   {
     id: 2,
     name: "Amit Sharma",
     company: "Nizamabad",
     review:
-      "కొన్ని బ్రాండ్‌లను పోల్చిన తర్వాత నేను Aquaway ను ఎంచుకున్నాను. ఈ వాటర్ ప్యూరిఫైయర్ నిర్వహణ చాలా సులభంగా ఉంది, అలాగే ఇన్‌స్టాలేషన్ సమయంలో సర్వీస్ టీమ్ మంచి సహాయం చేసింది. మొత్తంగా నా కొనుగోలుతో నేను సంతృప్తిగా ఉన్నాను.",
-    image: "/Images/ts-2.jpg",
+      "After comparing several brands, I chose Aquaway. This water purifier is very easy to maintain, and the service team was extremely helpful during the installation. Overall, I am very satisfied with my purchase.",
+    image: "/Images/R3.jpg",
   },
   {
     id: 3,
     name: "Priya Mehta",
     company: "Vijayawada",
     review:
-      "మా కుటుంబం ఈ వాటర్ ప్యూరిఫైయర్‌ను ఒక సంవత్సరానికి పైగా ఉపయోగిస్తోంది. నీటి నాణ్యత ఎల్లప్పుడూ చాలా బాగుంది, అలాగే ఫిల్టర్ మార్చడం కూడా సులభంగా ఉంటుంది. మా ఇంటికి ఇది నమ్మకమైన ఎంపికగా నిలిచింది.",
-    image: "/Images/ts-3.jpg",
+      "Our family has been using this water purifier for more than a year. The water quality has always been excellent, and replacing the filters is quick and easy. It has proven to be a reliable choice for our home.",
+    image: "/Images/R2.jpg",
   },
 ];

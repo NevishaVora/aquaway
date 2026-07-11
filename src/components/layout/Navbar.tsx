@@ -18,6 +18,10 @@ const navLinks = [
     href: "/#products",
   },
   {
+    name: "Services",
+    href: "/#services",
+  },
+  {
     name: "Why Choose",
     href: "/#features",
   },
