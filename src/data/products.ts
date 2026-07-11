@@ -256,9 +256,9 @@ export const products = [
       "Low Power Consumption",
     ],
 
-    price: "8,999",
+    price: "14,999",
 
-    oldPrice: "11,999",
+    oldPrice: "16,999",
 
     buttonColor: "blue",
     specifications: [
