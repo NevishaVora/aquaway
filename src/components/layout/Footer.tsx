@@ -71,6 +71,10 @@ const products = [
     name: "Ultra Plus",
     slug: "ultra-plus",
   },
+  {
+    name: "Coral",
+    slug: "coral",
+  },
 ];
 const services = [
   {
